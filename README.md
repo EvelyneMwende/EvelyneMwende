@@ -1,16 +1,26 @@
-## Hi there 👋
+# Evelyne Mwende
 
-<!--
-**EvelyneMwende/EvelyneMwende** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am passionate about finding the truth hidden in digital evidence. I work in digital forensics and incident response in Kenya, leading investigations from first alert to final report.
 
-Here are some ideas to get you started:
+## Investigate a case
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![The Midnight Login, an interactive forensics case](preview.png)](https://evelynemwende.github.io)
+
+**[The Midnight Login](https://evelynemwende.github.io)** walks you through how a cyber attack unfolds against MITRE ATT&CK, then hands you the evidence. Examine 12 realistic exhibits, decide what belongs to the attack and reach your verdict. The case is entirely fictional.
+
+## Use the tools
+
+**[DFIR Python Toolkit](https://github.com/EvelyneMwende/dfir-python-toolkit)** is a set of small, readable scripts for hashing evidence, decoding timestamps and PowerShell commands, extracting indicators and triaging logons.
+
+## What I work with
+
+| Area | Tools and frameworks |
+| --- | --- |
+| Forensics | EnCase, Forensic Explorer, Velociraptor |
+| Automation and analysis | Python, SQL, PowerShell |
+| Visualisation | Power BI, Tableau |
+| Frameworks | MITRE ATT&CK, ISO 27001, PCI DSS |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/evelyne-mwende)
