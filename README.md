@@ -2,11 +2,13 @@
 
 I am passionate about finding the truth hidden in digital evidence. I work in digital forensics and incident response in Kenya, leading investigations from first alert to final report.
 
+**[Visit my portfolio](https://evelynemwende.github.io)**
+
 ## Investigate a case
 
-[![The Midnight Login, an interactive forensics case](assets/midnight-login.png)](https://evelynemwende.github.io)
+[![The Midnight Login, an interactive forensics case](assets/midnight-login.png)](https://evelynemwende.github.io/midnight-login/)
 
-**[The Midnight Login](https://evelynemwende.github.io)** walks you through how a cyber attack unfolds against MITRE ATT&CK, then hands you the evidence. Examine 12 illustrated exhibits, decide what belongs to the attack and reach your verdict. The case is entirely fictional.
+**[The Midnight Login](https://evelynemwende.github.io/midnight-login/)** walks you through how a cyber attack unfolds against MITRE ATT&CK, then hands you the evidence. Examine 12 illustrated exhibits, decide what belongs to the attack and reach your verdict. The case is entirely fictional.
 
 ## Use the tools
 
